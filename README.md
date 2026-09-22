@@ -1,33 +1,33 @@
 # Interview Questions
 
-这是一个用于用户研究的半结构化访谈问题 skill，关注人们如何识别、解释和应对细微的身体或心理信号。
+This repository contains a reusable semi-structured interview-question skill for studying how people notice, interpret, and respond to subtle physical or psychological signals.
 
-## 适用场景
+## Intended use
 
-适用于研究以下经历：
+The skill is designed for research involving:
 
-- 高压力、过度负荷与倦怠；
-- 执行功能困难；
-- 高敏感与感官过载。
+- high pressure, overload, and burnout;
+- executive-function difficulties;
+- high sensitivity and sensory overload.
 
-## 访谈逻辑
+## Interview logic
 
-问题按照以下顺序递进：
+The questions progress through the following sequence:
 
-**识别信号 → 压力来源 → 卡住的环节 → 担忧 → 原因判断 → 忽略原因 → 归因 → 调整方法 → 困扰 → 理想支持 → 表达困难 → 反感与支持 → 功能优先级。**
+**Signal recognition → sources of pressure → points of difficulty → feared outcomes → causal interpretation → reasons for ignoring signals → attribution → coping methods → pain points → desired support → difficulty describing experiences → aversion and support preferences → feature prioritization.**
 
-完整的问题与使用说明见 [interview-questions/SKILL.md](interview-questions/SKILL.md)。
+## Research focus
 
-## 研究重点
+The skill helps investigate:
 
-本 skill 重点探索：
+- whether people can recognize early signals;
+- why signals may be treated as temporary, common, or manageable;
+- how signals become attributed to stress, personality, ability, or moral judgment;
+- whether current coping methods actually work;
+- what remains unresolved and what support people want.
 
-- 人们是否能识别早期信号；
-- 为什么会把信号视为暂时、常见或可以忍受；
-- 信号如何被归因于压力、性格、能力或道德评价；
-- 当前的调整方法是否真正有效；
-- 现有方法的不足，以及人们希望获得什么支持。
+## Usage
 
-## 使用方式
+Use [`interview-questions/SKILL.md`](interview-questions/SKILL.md) as a guide for designing or refining interviews. Adapt the wording to the participant's own experience and use follow-up questions to explore their reasoning and unmet needs.
 
-将 `interview-questions/SKILL.md` 作为访谈设计参考，按照受访者的实际经历灵活追问。问题不用于诊断，而用于理解个人体验、判断过程和未被满足的需求。
+The questions are intended to understand personal experiences, interpretations, and decisions—not to diagnose participants.

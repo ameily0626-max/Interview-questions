@@ -5,60 +5,60 @@ metadata:
   short-description: Design staged interview questions
 ---
 
-# 访谈问题设计 Skill
+# Interview Question Design Skill
 
-用于设计或修改关于“细微健康信号如何被识别、解释和应对”的半结构化访谈问题。
+Use this skill to design or revise semi-structured interviews about how subtle physical or psychological signals are noticed, interpreted, and addressed.
 
-## 核心逻辑
+## Core logic
 
-问题应沿着以下路径推进：
+Questions should progress through this sequence:
 
-**识别信号 → 了解压力来源 → 找到具体卡点 → 探索担忧 → 了解归因与判断 → 追问为何忽略 → 了解调整方法 → 挖掘困扰 → 探索理想支持 → 了解表达困难 → 识别反感与支持方式 → 确定最需要的功能。**
+**Signal recognition → sources of pressure → points of difficulty → feared outcomes → causal interpretation → reasons for ignoring signals → attribution → coping methods → pain points → desired support → difficulty describing experiences → aversion and support preferences → feature prioritization.**
 
-## 设计原则
+## Design principles
 
-- 先询问具体经历，再询问一般看法，避免一开始给参与者贴标签。
-- 用“你当时注意到什么”“你如何理解”替代暗示性问题。
-- 不把“正常”作为默认前提。应说明它可能指暂时、常见、可以自行应付，或不值得进一步处理。
-- 区分“感觉到信号”“解释信号”“采取行动”和“判断方法是否有效”。
-- 对调整方法持续追问：是否有效、解决了什么、没有解决什么、代价是什么、哪里令人不满意。
-- 保持问题开放，避免暗示参与者一定懒惰、过度敏感、缺乏意志力或需要医疗建议。
-- 涉及身体或心理状况时，不进行诊断；将问题聚焦于个人体验、理解和决策过程。
+- Ask about a specific experience before asking for general opinions.
+- Use open questions such as “What did you notice?” and “How did you interpret it?” rather than suggesting an answer.
+- Do not treat “normal” as self-explanatory. Clarify whether the participant means temporary, common, manageable, or not worth further attention.
+- Distinguish between noticing a signal, interpreting it, taking action, and judging whether the action worked.
+- Keep probing each coping method: Did it work? What did it solve? What did it fail to solve? What did it cost? What was unsatisfying?
+- Do not imply that the participant is lazy, overly sensitive, lacking willpower, or in need of a particular medical intervention.
+- Keep questions focused on lived experience, interpretation, and decision-making rather than diagnosis.
 
-## 推荐问题顺序
+## Recommended question sequence
 
-1. 通常最先注意到哪些信号，说明自己的状态或身体状况不对？当时发生了什么？
-2. 当时最主要的压力来自哪里？是工作或学习任务、时间截止、他人期待、经济压力，还是家庭责任？
-3. 压力大时，你最容易在哪一步卡住？是开始不了、做不完、反复修改、无法休息，还是睡不着？
-4. 你最害怕出现哪种身体或心理状况？为什么？
-5. 你当时认为这些身体或心理变化的原因是什么？接下来做了什么？
-6. 你当时为什么会这样判断，为什么忽略？
-7. 你把这些问题归因是什么？
-8. 你试过哪些调整方法？哪些有用，哪些完全没用？
-9. 整个过程中最令人困扰的是什么？
-10. 如果有人或工具在你高压时帮助你，你最希望它先做什么？
-11. 你是否很难向别人描述自己的感受？
-12. 什么建议会让你反感？
-13. 什么样的提醒会让你觉得被支持？
-14. 如果只能保留一个功能，你最需要：身体风险判断、任务拆解、休息提醒、情绪安抚，还是就医建议？
+1. What signals do you usually notice first that tell you your state or physical condition is not right? What was happening at the time?
+2. Where did the main pressure come from at that time? Work or study tasks, deadlines, other people's expectations, financial pressure, family responsibilities, or something else?
+3. When the pressure increases, where do you most often get stuck? Is it starting, finishing, repeated revision, being unable to rest, falling asleep, or something else?
+4. What physical or psychological state are you most afraid of experiencing? Why?
+5. What did you think was causing those physical or psychological changes? What did you do next?
+6. Why did you interpret the situation that way? Why did you ignore it or decide not to act on it?
+7. What did you attribute these difficulties to?
+8. What methods have you tried to adjust or cope? Which helped, and which did not help at all?
+9. What was the most troubling part of the whole experience?
+10. If a person or tool could support you when you are under high pressure, what would you want it to do first?
+11. Do you find it difficult to describe your experience to other people?
+12. What kinds of advice would make you resist or feel annoyed?
+13. What kind of reminder would make you feel supported?
+14. If you could keep only one feature, which would you need most: physical-risk assessment, task breakdown, rest reminders, emotional reassurance, or guidance about seeking medical care?
 
-## 追问方法
+## Follow-up prompts
 
-当参与者提到一个信号、原因或调整方法时，优先追问：
+When a participant mentions a signal, explanation, or coping method, ask:
 
-- “你当时为什么这样判断？”
-- “后来发生了什么？”
-- “你怎么知道它有效或无效？”
-- “它解决了什么问题，又留下了什么问题？”
-- “什么地方最令人困扰或不满意？”
-- “什么样的帮助会让你更早采取行动？”
+- “Why did you interpret it that way?”
+- “What happened afterward?”
+- “How did you know whether it worked?”
+- “What problem did it solve, and what problem remained?”
+- “What part was most troubling or unsatisfying?”
+- “What kind of support would help you act earlier?”
 
-## 适用人群
+## Applicable participant groups
 
-可根据受访者经历调整措辞，适用于：
+Adapt the wording to the participant's experience. The framework can be used with people who report:
 
-- 高压力、过度负荷或倦怠经历者；
-- 执行功能困难者；
-- 高敏感或感官过载经历者。
+- high pressure, overload, or burnout;
+- executive-function difficulties;
+- high sensitivity or sensory overload.
 
-不要假定受访者属于某一诊断类别；应让其先描述自己的体验。
+Do not assume that a participant belongs to a diagnostic category. Let them describe their own experience first.
